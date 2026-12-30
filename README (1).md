@@ -7,7 +7,6 @@
 
 [✨ Features](#-features) • [🛠️ Build](#️-build-from-source) • [⌨️ Shortcuts](#️-keyboard-shortcuts) • [🗺️ Roadmap](#️-roadmap) • [📄 License](#-license)
 
-<img src="assets/preview.png" alt="RuCoder interface with sample files" width="900">
 
 <sub>Interface preview with sample data, rendered in a Linux browser</sub>
 
