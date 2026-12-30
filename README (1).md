@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="assets/logo.png" alt="RuCoder logo" width="140">
 
 # RuCoder
 
